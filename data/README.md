@@ -1,0 +1,1 @@
+Follow instructions in the [root README](../README.md#data-and-file-structure) when populating this folder.
