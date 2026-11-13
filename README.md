@@ -36,11 +36,26 @@ data
 |   |   └─── *.PNT
 │   └───SnowPits
 |       └─── Pit_YYMMDD_SiteName.xlsx
-└───2025
-    ├───SMP
-    |   └─── *.PNT
-    └───SnowPits
-        └─── Pit_YYMMDD_SiteName.xlsx
+├───2025
+│   ├───SMP
+|   |   └─── *.PNT
+│   └───SnowPits
+|       └─── Pit_YYMMDD_SiteName.xlsx
+├───2026
+│   ├───SMP
+|   |   └─── *.PNT
+│   └───SnowPits
+|       └─── Pit_YYMMDD_SiteName.xlsx
+└───AWS
+    ├───AWS_locations.csv
+    ├───AWS_variables.csv
+    ├───CEN_hour.csv
+    ├───EGP_day.csv
+    ├───EGP_hour.csv
+    ├───HUM_hour.csv
+    ├───NAE_hour.csv
+    ├───NEM_hour.csv
+    └───TUN_hour.csv
 ```
 
 In each site's pit sheet, there must be an worksheet titled "SMP" containing a column specifying which SMP profiles should be used when calibrating.
@@ -58,6 +73,7 @@ Each study site's complement of SMP and Pit data must be aligned in order to pro
     - [`ProfileCalculation`](./notebooks/ProfileCalculation.ipynb)
     - [`scaling_stats`](./notebooks/scaling_stats.ipynb)
     - [`SMP-Transect-Table`](./notebooks/SMP-Transect-Table.ipynb)
+    - [`StratigraphyProfiles`](./notebooks/StratigraphyProfiles.ipynb)
 
 
 ## Adding Custom Parameterizations to SnowMicroPyn

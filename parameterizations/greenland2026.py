@@ -1,6 +1,7 @@
 """Calculation of density.
 
-This module implements the methods to derive density from SnowMicroPen's signal as described in publication
+This module implements the methods to derive density from SnowMicroPen's signal as described in publication 
+#montpetitetal#
 
 """
 
