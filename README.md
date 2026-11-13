@@ -41,11 +41,6 @@ data
 |   |   └─── *.PNT
 │   └───SnowPits
 |       └─── Pit_YYMMDD_SiteName.xlsx
-├───2026
-│   ├───SMP
-|   |   └─── *.PNT
-│   └───SnowPits
-|       └─── Pit_YYMMDD_SiteName.xlsx
 └───AWS
     ├───AWS_locations.csv
     ├───AWS_variables.csv
