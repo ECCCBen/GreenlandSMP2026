@@ -1,6 +1,3 @@
-# python3
-# conda create -n py3-tvc python=3 pandas openpyxl matplotlib shapely -c defaults
-# conda activate py3-tvc
 from io import BytesIO
 from pathlib import Path
 
@@ -382,26 +379,3 @@ def parse_pit_datetime(date, time):
     except (ValueError, TypeError):
         timestamp = 'Unreadable'
     return timestamp
-
-
-if __name__ == '__main__':
-    '''
-    demo 
-    '''
-    test_xlsx = './demo/Pit_DDMMYY_SS_PP_V2.xlsx'
-    foo = SnowPitSheet(test_xlsx)
-    # fancy-pants string method overriding
-    print(foo)
-    print('\n')
-    for key in foo.meta:
-        print(f'{key}:    {foo.meta[key]}')
-    print('\n')
-    print(foo.data.info())
-    print('\n')
-    # possible to use .loc to get multiple columns belonging to different "levels"
-    print(foo.data.loc[:, (slice(None), 'HeightAboveGround_Top[cm]')])
-    print('\n')
-    # can also treat each level ['ssa', 'density', 'temperature', 'stratigraphy'] as a property of the larger dataframe
-    print(foo.data.density.columns)
-    print('\n')
-    print(foo.data.density['DensityProfile_A[kg/m^3]'].head(5))
