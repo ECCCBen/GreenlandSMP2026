@@ -1,6 +1,4 @@
-# Greenland SMP Repo
-
-[TOC]
+# Greenland SMP 2026
 
 ## Shields pointing to preprint/DOI
 
@@ -21,11 +19,30 @@
 
 ## Python Environment Configuration
 
-Using whichever Python environment management tool you are comfortable with (we suggest [Miniforge](https://conda-forge.org/download/)), install the packages listed in [`environment.yml`](environment.yml)
+Using whichever Python environment management tool you are comfortable with (we suggest [Miniforge](https://conda-forge.org/download/)), install the packages listed in [`environment.yml`](environment.yml):
+
+```
+conda env create -f environment.yml
+```
 
 ## Data and File Structure
 
 The scripts in this repository require [SnowMicroPen](https://www.slf.ch/en/about-the-slf/instrumented-field-sites-and-laboratories/snow-instruments/snowmicropenr/) (SMP) measurement files (`*.PNT`) as well as Snow Pit worksheets (`*.xlsx`) which conform to the same standard pit sheet in-use at ECCC.
+
+### Data links:
+
+SMP measurements from [ECCC](https://www.canada.ca/en/environment-climate-change.html)
+
+Automated Weather Station Data (AWS) from [GEUS](https://dataverse.geus.dk/dataverse/AWS)
+
+![Static Badge](https://img.shields.io/badge/EastGrip-data-orange?link=https%3A%2F%2Fdataverse.geus.dk%2Ffile.xhtml%3FpersistentId%3Ddoi%3A10.22008%2FFK2%2FIW73UU%2FQC229R)
+![Static Badge](https://img.shields.io/badge/Century-data-orange?link=https%3A%2F%2Fdataverse.geus.dk%2Ffile.xhtml%3FpersistentId%3Ddoi%3A10.22008%2FFK2%2FIW73UU%2FSM70XM)
+![Static Badge](https://img.shields.io/badge/Humboldt-data-orange?link=https%3A%2F%2Fdataverse.geus.dk%2Ffile.xhtml%3FpersistentId%3Ddoi%3A10.22008%2FFK2%2FIW73UU%2FIWQF5P)
+![Static Badge](https://img.shields.io/badge/Tunu-data-orange?link=https%3A%2F%2Fdataverse.geus.dk%2Ffile.xhtml%3FpersistentId%3Ddoi%3A10.22008%2FFK2%2FIW73UU%2FBZYECR)
+![Static Badge](https://img.shields.io/badge/NASA%20East-data-orange?link=https%3A%2F%2Fdataverse.geus.dk%2Ffile.xhtml%3FpersistentId%3Ddoi%3A10.22008%2FFK2%2FIW73UU%2FRKGSQY)
+
+
+
 
 To replicate the work in #montpetitetal#, the following structure is suggested:
 
@@ -43,9 +60,7 @@ data
 |       └─── Pit_YYMMDD_SiteName.xlsx
 └───AWS
     ├───AWS_locations.csv
-    ├───AWS_variables.csv
     ├───CEN_hour.csv
-    ├───EGP_day.csv
     ├───EGP_hour.csv
     ├───HUM_hour.csv
     ├───NAE_hour.csv
@@ -60,15 +75,13 @@ In each site's pit sheet, there must be an worksheet titled "SMP" containing a c
 Each study site's complement of SMP and Pit data must be aligned in order to properly estimate density coefficients: 
 
 1. Run the validation notebooks in [`notebooks/YYYY`](./notebooks/)
-2. Run the calibration notebook [`notebooks/AllSites_Part2_Calibration.ipynb`](./notebooks/AllSites_Part2_Calibration.ipynb)
+2. Run the calibration notebook [`notebooks/02-G2026_DensityCoefficients`](./notebooks/02-G2026_DensityCoefficients.ipynb)
 3. Analysis notebooks are now ready to run:
-    - [`AWSplots`](./notebooks/AWSplots.ipynb)
-    - [`CalculateSWE`](./notebooks/CalculateSWE.ipynb)
-    - [`CalibrationComparison`](./notebooks/CalibrationComparison.ipynb)
-    - [`ProfileCalculation`](./notebooks/ProfileCalculation.ipynb)
-    - [`scaling_stats`](./notebooks/scaling_stats.ipynb)
-    - [`SMP-Transect-Table`](./notebooks/SMP-Transect-Table.ipynb)
-    - [`StratigraphyProfiles`](./notebooks/StratigraphyProfiles.ipynb)
+    - [`notebooks/03-AWS_plots`](./notebooks/03-AWS_plots.ipynb)
+    - [`notebooks/04-StratigraphyProfiles`](./notebooks/04-StratigraphyProfiles.ipynb)
+    - [`notebooks/05-VerticalScalingStats`](./notebooks/05-VerticalScalingStats.ipynb)
+    - [`notebooks/06-SWE-DensityResults`](./notebooks/06-SWE-DensityResults.ipynb)
+    - [`notebooks/07-SMP-Transects`](./notebooks/07-SMP-Transects.ipynb)
 
 
 ## Adding Custom Parameterizations to SnowMicroPyn
