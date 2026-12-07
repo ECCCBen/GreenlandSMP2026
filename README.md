@@ -33,7 +33,9 @@ The scripts in this repository require [SnowMicroPen](https://www.slf.ch/en/abou
 
 ### Data links:
 
-SMP and pit measurements from [![Static Badge](https://doi.org/10.5281/zenodo.24399597)][ECCC](https://doi.org/10.22008/FK2/9QEOWZ)
+SMP and pit measurements from [ECCC](https://www.canada.ca/en/environment-climate-change.html)
+
+[![Static Badge](https://img.shields.io/badge/SMP%20and%20Pit-data-orange)](https://doi.org/10.5281/zenodo.24399597)
 
 Automated Weather Station Data (AWS) from [GEUS](https://dataverse.geus.dk/dataverse/AWS)
 
