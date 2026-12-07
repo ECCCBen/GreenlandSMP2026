@@ -35,11 +35,11 @@ SMP measurements from [ECCC](https://www.canada.ca/en/environment-climate-change
 
 Automated Weather Station Data (AWS) from [GEUS](https://dataverse.geus.dk/dataverse/AWS)
 
-![Static Badge](https://img.shields.io/badge/EastGrip-data-orange?link=https%3A%2F%2Fdataverse.geus.dk%2Ffile.xhtml%3FpersistentId%3Ddoi%3A10.22008%2FFK2%2FIW73UU%2FQC229R)
-![Static Badge](https://img.shields.io/badge/Century-data-orange?link=https%3A%2F%2Fdataverse.geus.dk%2Ffile.xhtml%3FpersistentId%3Ddoi%3A10.22008%2FFK2%2FIW73UU%2FSM70XM)
-![Static Badge](https://img.shields.io/badge/Humboldt-data-orange?link=https%3A%2F%2Fdataverse.geus.dk%2Ffile.xhtml%3FpersistentId%3Ddoi%3A10.22008%2FFK2%2FIW73UU%2FIWQF5P)
-![Static Badge](https://img.shields.io/badge/Tunu-data-orange?link=https%3A%2F%2Fdataverse.geus.dk%2Ffile.xhtml%3FpersistentId%3Ddoi%3A10.22008%2FFK2%2FIW73UU%2FBZYECR)
-![Static Badge](https://img.shields.io/badge/NASA%20East-data-orange?link=https%3A%2F%2Fdataverse.geus.dk%2Ffile.xhtml%3FpersistentId%3Ddoi%3A10.22008%2FFK2%2FIW73UU%2FRKGSQY)
+[![Static Badge](https://img.shields.io/badge/East%20Grip-data-orange)](https://doi.org/10.22008/FK2/IW73UU/QC229R)
+[![Static Badge](https://img.shields.io/badge/Century-data-orange)](https://dataverse.geus.dk/file.xhtml?persistentId=doi:10.22008/FK2/IW73UU/SM70XM)
+[![Static Badge](https://img.shields.io/badge/Humboldt-data-orange)](https://dataverse.geus.dk/file.xhtml?persistentId=doi:10.22008/FK2/IW73UU/IWQF5P)
+[![Static Badge](https://img.shields.io/badge/Tunu%20N-data-orange)](https://dataverse.geus.dk/file.xhtml?persistentId=doi:10.22008/FK2/IW73UU/BZYECR)
+[![Static Badge](https://img.shields.io/badge/NASA%20East-data-orange)](https://doi.org/10.22008/FK2/IW73UU/RKGSQY)
 
 
 
