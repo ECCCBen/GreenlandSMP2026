@@ -1,6 +1,3 @@
-ALL GREENLAND PARAMETERIZATIONS STANDARDIZED TO WINDOWSIZE OF 2
+These parameterization scripts are designed to be drop-in additions to [SnowmicroPyn](https://github.com/slf-dot-ch/snowmicropyn)
 
-ADD NEW PARAMETERIZATIONS HERE
-<conda-env-dir>\Lib\site-packages\snowmicropyn\parameterizations\<parameterization_name>.py
-
-Any problems, follow https://snowmicropyn.readthedocs.io/en/latest/parameterization.html#adding-custom-parameterizations-to-snowmicropyn
+To add these parameterizations to your environment, follow the guide at https://snowmicropyn.readthedocs.io/en/latest/parameterization.html#adding-custom-parameterizations-to-snowmicropyn

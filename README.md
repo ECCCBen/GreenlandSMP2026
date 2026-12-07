@@ -8,7 +8,7 @@ Open-Access Publication: [![Static Badge](https://img.shields.io/badge/The%20Cry
 
 ## Abstract
 
-Measurements of snow density and stratigraphy are important for assessing the mass balance of glaciers and ice sheets and for providing critical information to remote sensing datasets where snow properties influence signal propagation and penetration. However, snow density and stratigraphy measurements are sparse in time and space. This sparseness impedes the quantification of measurement uncertainties and the assessment of their representativeness across different spatial scales. The Snow MicroPenetrometer (SMP) enables rapid measurement of snow force profiles from which snow density can be estimated, but this measurement technique has seen only limited use on polar ice sheets. Here, we use SMP profiles, acquired at six sites in northern Greenland, to calculate the first set of Greenland-specific coefficients to convert the SMP force profiles to density at 1~mm vertical resolution (R$^2$~=~0.75; RMSE~=~23.8~kg$\cdot$m$^{−3}$). Multiple SMP profiles also enabled quantification of SMP density uncertainties ($\sigma$~=15.4~kg$\cdot$m$^{−3}$), which has not been done in previous studies. At one site (EGP), transects of SMP measurements were acquired at 10~m and 250~m spacings to determine drift- and site-scale variability in stratigraphy and in seasonal accumulation of snow water equivalent (SWE).  Analysis of sonic ranger and air temperature observations from the adjacent weather station showed that stratigraphic layers identified in the SMP force profiles were related to discrete snow accumulation and melt events, showing the potential and added value of SMP measurements on the Greenland ice sheet.  
+Measurements of snow density and stratigraphy are important for assessing the mass balance of glaciers and ice sheets and for providing critical information to remote sensing datasets where snow properties influence signal propagation and penetration. However, snow density and stratigraphy measurements are sparse in time and space. This sparseness impedes the quantification of measurement uncertainties and the assessment of their representativeness across different spatial scales. The Snow MicroPenetrometer (SMP) enables rapid measurement of snow force profiles from which snow density can be estimated, but this measurement technique has seen only limited use on polar ice sheets. Here, we use SMP profiles, acquired at six sites in northern Greenland, to calculate the first set of Greenland-specific coefficients to convert the SMP force profiles to density at 1~mm vertical resolution ($R^2 = 0.75;\ \mathrm{RMSE} = 23.8\ \mathrm{kg}\cdot\mathrm{m}^{-3}$). Multiple SMP profiles also enabled quantification of SMP density uncertainties ($\sigma = 15.4\ \mathrm{kg}\cdot\mathrm{m}^{-3}$), which has not been done in previous studies. At one site (EGP), transects of SMP measurements were acquired at 10~m and 250~m spacings to determine drift- and site-scale variability in stratigraphy and in seasonal accumulation of snow water equivalent (SWE).  Analysis of sonic ranger and air temperature observations from the adjacent weather station showed that stratigraphic layers identified in the SMP force profiles were related to discrete snow accumulation and melt events, showing the potential and added value of SMP measurements on the Greenland ice sheet.  
 
 ## Map of SMP observations
 
@@ -31,7 +31,7 @@ conda env create -f environment.yml
 
 The scripts in this repository require [SnowMicroPen](https://www.slf.ch/en/about-the-slf/instrumented-field-sites-and-laboratories/snow-instruments/snowmicropenr/) (SMP) measurement files (`*.PNT`) as well as Snow Pit worksheets (`*.xlsx`) which conform to the same standard pit sheet in-use at ECCC.
 
-### Data links:
+### Data links
 
 SMP and pit measurements from [ECCC](https://www.canada.ca/en/environment-climate-change.html)
 
@@ -45,8 +45,7 @@ Automated Weather Station Data (AWS) from [GEUS](https://dataverse.geus.dk/datav
 [![Static Badge](https://img.shields.io/badge/Tunu%20N-data-orange)](https://dataverse.geus.dk/file.xhtml?persistentId=doi:10.22008/FK2/IW73UU/BZYECR)
 [![Static Badge](https://img.shields.io/badge/NASA%20East-data-orange)](https://doi.org/10.22008/FK2/IW73UU/RKGSQY)
 
-
-
+### Data structure
 
 To replicate the work in #montpetitetal#, the following structure is suggested:
 
