@@ -2,7 +2,7 @@
 
 ## Shields pointing to preprint/DOI
 
-> Montpetit B., Derksen C., Solgaard A. M., Shields C. L., Vandercrux B., Ahlstr\o{}m A. P., Meloche J., Brady M., and Karlsson N. B.: Snow Micropenetrometer Measurements in the Accumulation Zone of the Greenland Ice Sheet, , EGUsphere [preprint], [https://doi.org/10.5194/egusphere-2026-7775](https://doi.org/10.5194/egusphere-2026-7775), 2026.  
+> Montpetit B., Derksen C., Solgaard A. M., Shields C. L., Vandercrux B., Ahlstrøm A. P., Meloche J., Brady M., and Karlsson N. B.: Snow Micropenetrometer Measurements in the Accumulation Zone of the Greenland Ice Sheet, , EGUsphere [preprint], [https://doi.org/10.5194/egusphere-2026-7775](https://doi.org/10.5194/egusphere-2026-7775), 2026.  
   
 Open-Access Publication: [![Static Badge](https://img.shields.io/badge/The%20Cryosphere-blue)](https://doi.org/10.5194/egusphere-2026-7775)
 
