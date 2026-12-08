@@ -215,6 +215,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# VSCode
+.vscode
+
 exports
 Greenland 2024
 notebooks/output

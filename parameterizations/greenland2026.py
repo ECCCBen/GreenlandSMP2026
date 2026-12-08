@@ -1,7 +1,11 @@
 """Calculation of density.
 
 This module implements the methods to derive density from SnowMicroPen's signal as described in publication 
-#montpetitetal#
+`Snow Micropenetrometer Measurements in the Accumulation Zone of the Greenland Ice Sheet
+<https://doi.org/10.5194/egusphere-2026-7775>`_ Benoit Montpetit, Chris Derksen, Anne M. Solgaard, 
+Christopher L. Shields, Baptise Vandercrux, Andreas P. Ahlstrøm, Julien Meloche, Mike Brady, and 
+Nanna B. Karlsson:  preprinted in `EGUsphere`
+<https://doi.org/10.5194/egusphere-2026-7775>`_, 2026.
 
 """
 
