@@ -81,9 +81,9 @@ Each study site's complement of SMP and Pit data must be aligned in order to pro
 2. Run the calibration notebook [`notebooks/02-G2026_DensityCoefficients`](./notebooks/02-G2026_DensityCoefficients.ipynb)
 3. Analysis notebooks are now ready to run:
     - [`notebooks/03-AWS_plots`](./notebooks/03-AWS_plots.ipynb)
-    - [`notebooks/04-StratigraphyProfiles`](./notebooks/04-StratigraphyProfiles.ipynb)
-    - [`notebooks/05-VerticalScalingStats`](./notebooks/05-VerticalScalingStats.ipynb)
-    - [`notebooks/06-SWE-DensityResults`](./notebooks/06-SWE-DensityResults.ipynb)
+    - [`notebooks/04-SWE-DensityResults`](./notebooks/04-SWE-DensityResults.ipynb) <-- Must add G2026 parameterization prior to running!
+    - [`notebooks/05-StratigraphyProfiles`](./notebooks/05-StratigraphyProfiles.ipynb)
+    - [`notebooks/06-VerticalScalingStats`](./notebooks/06-VerticalScalingStats.ipynb)
     - [`notebooks/07-SMP-Transects`](./notebooks/07-SMP-Transects.ipynb)
 
 
