@@ -36,13 +36,14 @@ SMP and pit measurements from [ECCC](https://www.canada.ca/en/environment-climat
 
 [![Static Badge](https://img.shields.io/badge/SMP%20and%20Pit-data-orange)](https://doi.org/10.5281/zenodo.24399597)
 
-Automated Weather Station Data (AWS) from [GEUS](https://dataverse.geus.dk/dataverse/AWS)
+Automated Weather Station Data (AWS) from [GEUS](https://doi.org/10.22008/FK2/IW73UU)
 
 [![Static Badge](https://img.shields.io/badge/East%20Grip-data-orange)](https://doi.org/10.22008/FK2/IW73UU/QC229R)
-[![Static Badge](https://img.shields.io/badge/Century-data-orange)](https://dataverse.geus.dk/file.xhtml?persistentId=doi:10.22008/FK2/IW73UU/SM70XM)
-[![Static Badge](https://img.shields.io/badge/Humboldt-data-orange)](https://dataverse.geus.dk/file.xhtml?persistentId=doi:10.22008/FK2/IW73UU/IWQF5P)
-[![Static Badge](https://img.shields.io/badge/Tunu%20N-data-orange)](https://dataverse.geus.dk/file.xhtml?persistentId=doi:10.22008/FK2/IW73UU/BZYECR)
+[![Static Badge](https://img.shields.io/badge/Century-data-orange)](https://doi.org/10.22008/FK2/IW73UU/SM70XM)
+[![Static Badge](https://img.shields.io/badge/Humboldt-data-orange)](https://doi.org/10.22008/FK2/IW73UU/IWQF5P)
+[![Static Badge](https://img.shields.io/badge/Tunu%20N-data-orange)](https://doi.org/10.22008/FK2/IW73UU/BZYECR)
 [![Static Badge](https://img.shields.io/badge/NASA%20East-data-orange)](https://doi.org/10.22008/FK2/IW73UU/RKGSQY)
+[![Static Badge](https://img.shields.io/badge/NEEM-data-orange)](https://doi.org/10.22008/FK2/IW73UU/VGIYAI)
 
 ### Data structure
 
