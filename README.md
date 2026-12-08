@@ -1,7 +1,5 @@
 # Greenland SMP 2026
 
-## Shields pointing to preprint/DOI
-
 > Montpetit B., Derksen C., Solgaard A. M., Shields C. L., Vandercrux B., Ahlstrøm A. P., Meloche J., Brady M., and Karlsson N. B.: Snow Micropenetrometer Measurements in the Accumulation Zone of the Greenland Ice Sheet, , EGUsphere [preprint], [https://doi.org/10.5194/egusphere-2026-7775](https://doi.org/10.5194/egusphere-2026-7775), 2026.  
   
 Open-Access Publication: [![Static Badge](https://img.shields.io/badge/The%20Cryosphere-blue)](https://doi.org/10.5194/egusphere-2026-7775)
@@ -81,7 +79,7 @@ Each study site's complement of SMP and Pit data must be aligned in order to pro
 2. Run the calibration notebook [`notebooks/02-G2026_DensityCoefficients`](./notebooks/02-G2026_DensityCoefficients.ipynb)
 3. Analysis notebooks are now ready to run:
     - [`notebooks/03-AWS_plots`](./notebooks/03-AWS_plots.ipynb)
-    - [`notebooks/04-SWE-DensityResults`](./notebooks/04-SWE-DensityResults.ipynb) <-- Must add G2026 parameterization prior to running!
+    - [`notebooks/04-SWE-DensityResults`](./notebooks/04-SWE-DensityResults.ipynb) <-- Must add M2024/G2026 parameterizations prior to running!
     - [`notebooks/05-StratigraphyProfiles`](./notebooks/05-StratigraphyProfiles.ipynb)
     - [`notebooks/06-VerticalScalingStats`](./notebooks/06-VerticalScalingStats.ipynb)
     - [`notebooks/07-SMP-Transects`](./notebooks/07-SMP-Transects.ipynb)
